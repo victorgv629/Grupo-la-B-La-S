@@ -1,0 +1,1415 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grupo La B y La S - Agrupación musical de Llay Llay, V Región. Música y alegría para fiestas privadas, eventos y shows en vivo. Contrataciones por WhatsApp.">
+  <title>Grupo La B y La S | Sitio Oficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --red:#111111;
+      --red-dark:#000000;
+      --red-soft:#444444;
+      --gold:#e6e6e6;
+      --dark:#111111;
+      --text:#222222;
+      --muted:#5a5a5a;
+      --light:#f4f4f4;
+      --white:#ffffff;
+      --line:#dddddd;
+      --max:1200px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Open Sans', Arial, sans-serif;
+      color:var(--text);
+      background:var(--white);
+      line-height:1.6;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(100% - 48px, var(--max)); margin-inline:auto;}
+
+    /* HEADER */
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:100;
+      background:rgba(255,255,255,0.97);
+      border-bottom:1px solid rgba(0,0,0,0.06);
+      backdrop-filter:saturate(120%) blur(6px);
+    }
+    .nav{
+      min-height:86px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+      padding:10px 0;
+    }
+    .brand{
+      display:inline-flex;
+      align-items:center;
+      gap:14px;
+      text-decoration:none;
+      flex-shrink:0;
+    }
+    .brand-logo{
+      width:58px;
+      height:58px;
+      border-radius:50%;
+      background: radial-gradient(circle at 35% 30%, #f2f2f2, #bdbdbd 45%, #6a6a6a 100%);
+      padding:3px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.12);
+    }
+    .brand-logo-inner{
+      width:100%;height:100%;border-radius:50%;
+      background: linear-gradient(180deg, #2a2a2a 0%, #111111 100%);
+      border:2px solid rgba(255,255,255,0.55);
+      display:flex;align-items:center;justify-content:center;
+      font-family:'Oswald', Impact, sans-serif;
+      color:#f0f0f0;
+      font-size:1.05rem;
+      letter-spacing:1px;
+      line-height:1;
+    }
+    .brand-name{
+      font-family:'Oswald', Impact, sans-serif;
+      font-size:1.9rem;
+      line-height:0.95;
+      text-transform:uppercase;
+      color:var(--red);
+      letter-spacing:0.5px;
+    }
+    .brand-name span{display:block; font-size:0.72rem; color:#7a6f6a; font-family:'Open Sans', Arial, sans-serif; font-weight:700; letter-spacing:2px; margin-top:6px;}
+    .nav-links{
+      list-style:none; margin:0; padding:0;
+      display:flex; align-items:center; gap:28px;
+    }
+    .nav-links a{
+      font-family:'Oswald', Impact, sans-serif;
+      font-size:1.02rem;
+      text-transform:uppercase;
+      letter-spacing:0.8px;
+      color:#2b2b2b;
+      padding:8px 0;
+      position:relative;
+      transition:color .2s ease;
+    }
+    .nav-links a:hover{color:var(--red);}
+    .nav-links a.active{color:var(--red);}
+    .nav-links a.active::after{
+      content:""; position:absolute; left:0; bottom:0; width:100%; height:2px; background:var(--red);
+    }
+    .menu-toggle{
+      display:none;
+      background:none; border:0; padding:8px; cursor:pointer;
+      width:46px; height:46px; color:#222;
+    }
+    .menu-toggle svg{width:100%;height:100%;}
+
+    /* HERO */
+    .hero{
+      position:relative;
+      min-height:78vh;
+      display:flex;
+      align-items:center;
+      background:#111111;
+      overflow:hidden;
+    }
+    .hero-bg{
+      position:absolute; inset:0;
+      background:
+        linear-gradient(90deg, rgba(35,10,12,0.88) 0%, rgba(35,10,12,0.72) 38%, rgba(35,10,12,0.25) 72%, rgba(35,10,12,0.15) 100%),
+        radial-gradient(ellipse 800px 500px at 75% 40%, rgba(255,255,255,0.12), transparent 70%),
+        linear-gradient(135deg, #2b2b2b 0%, #1a1a1a 35%, #3a3a3a 60%, #111111 100%);
+    }
+    /* decorative instruments silhouettes */
+    .hero-bg .deco{
+      position:absolute; color:rgba(255,255,255,0.05); font-family:Georgia,serif; line-height:1; pointer-events:none;
+    }
+    .hero-bg .deco-1{font-size:280px; right:8%; top:8%; transform:rotate(10deg);}
+    .hero-bg .deco-2{font-size:180px; right:28%; bottom:8%; transform:rotate(-15deg);}
+    .hero-inner{
+      position:relative;
+      width:min(100% - 48px, var(--max));
+      margin-inline:auto;
+      padding:70px 0;
+      display:grid;
+      grid-template-columns:minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap:30px;
+      align-items:center;
+    }
+    .hero-kicker{
+      display:inline-block;
+      font-size:0.82rem;
+      font-weight:700;
+      letter-spacing:3px;
+      text-transform:uppercase;
+      color:#e5e5e5;
+      margin-bottom:16px;
+      padding-left:14px;
+      border-left:3px solid #ffffff;
+    }
+    .hero h1{
+      font-family:'Oswald', Impact, sans-serif;
+      font-size:clamp(3rem, 7vw, 5.6rem);
+      line-height:0.92;
+      margin:0 0 20px;
+      text-transform:uppercase;
+      color:#fff;
+      letter-spacing:1px;
+    }
+    .hero h1 .gold{color:#f0f0f0;}
+    .hero p{
+      font-size:1.08rem;
+      color:#f0e8e3;
+      max-width:620px;
+      margin:0 0 30px;
+      line-height:1.8;
+    }
+    .hero-actions{display:flex; gap:14px; flex-wrap:wrap; align-items:center;}
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:14px 28px;
+      font-family:'Oswald', Impact, sans-serif;
+      font-size:1rem;
+      letter-spacing:1px;
+      text-transform:uppercase;
+      border-radius:3px;
+      border:2px solid transparent;
+      cursor:pointer;
+      transition:all .2s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{transform:translateY(-2px);}
+    .btn-primary{
+      background:var(--red); color:#fff; border-color:var(--red);
+    }
+    .btn-primary:hover{background:var(--red-dark); border-color:var(--red-dark);}
+    .btn-outline{
+      background:transparent; color:#fff; border-color:rgba(255,255,255,0.75);
+    }
+    .btn-outline:hover{background:#fff; color:#222;}
+    .btn-gold{
+      background:#f0f0f0; color:#111111; border-color:#f0f0f0;
+    }
+    .btn-gold:hover{background:#ffffff;}
+    .btn svg{width:20px;height:20px;flex-shrink:0;}
+
+    .hero-media{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+    .hero-feature{
+      width:min(100%, 520px);
+      background:rgba(0,0,0,0.28);
+      border:1px solid rgba(255,255,255,0.15);
+      border-radius:6px;
+      padding:10px;
+      box-shadow:0 20px 50px rgba(0,0,0,0.35);
+      backdrop-filter: blur(2px);
+    }
+    .hero-feature .frame{
+      aspect-ratio:16/9;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.10), rgba(0,0,0,0.35)),
+        linear-gradient(180deg, #4a4a4a 0%, #1e1e1e 100%);
+      border-radius:3px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:30px;
+      color:#fff;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-feature .frame.frame-photo{ padding:0; }
+    .hero-feature .frame .frame-img{
+      position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+      filter:none;
+    }
+    .hero-feature .frame .frame-overlay{
+      position:absolute; inset:0;
+      background:linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0.65) 100%);
+    }
+    .hero-feature .frame .frame-content{
+      position:relative; z-index:2;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      text-align:center; padding:30px; width:100%; height:100%;
+    }
+    .hero-feature .frame .play-badge{
+      width:74px; height:74px; border-radius:50%;
+      background:rgba(20,20,20,0.92);
+      display:grid; place-items:center;
+      margin-bottom:16px;
+      box-shadow:0 8px 24px rgba(0,0,0,0.35);
+      border:3px solid rgba(255,255,255,0.85);
+    }
+    .hero-feature .frame .play-badge svg{width:30px;height:30px; margin-left:4px; fill:#fff;}
+    .hero-feature .frame h3{
+      font-family:'Oswald', Impact, sans-serif;
+      font-size:1.8rem;
+      margin:0 0 6px;
+      text-transform:uppercase;
+      letter-spacing:1px;
+    }
+    .hero-feature .frame p{margin:0; color:#f0dfd5; font-size:0.95rem;}
+    .hero-feature .frame .notes{
+      position:absolute; font-family:Georgia,serif; color:rgba(255,255,255,0.08); font-size:120px; line-height:1;
+    }
+    .hero-feature .frame .notes.n1{top:-10px; left:10px;}
+    .hero-feature .frame .notes.n2{bottom:-20px; right:10px; font-size:90px;}
+    .hero-feature-caption{
+      display:flex; justify-content:space-between; gap:10px; align-items:center;
+      padding:12px 4px 2px;
+      color:#f0e3d8;
+      font-size:0.8rem;
+      font-weight:600;
+    }
+    .hero-feature-caption span{display:inline-flex; align-items:center; gap:8px;}
+    .hero-feature-caption .dot{width:8px;height:8px;border-radius:50%;background:#ffffff; box-shadow:0 0 0 4px rgba(255,255,255,0.15);}
+
+    /* SECTION GENERIC */
+    .section{padding:72px 0;}
+    .section-gray{background:var(--light);}
+    .section-white{background:#fff;}
+    .section-dark{background:#1e1717; color:#fff;}
+    .section-title{
+      font-family:'Oswald', Impact, sans-serif;
+      font-size:clamp(2rem, 4.5vw, 3.2rem);
+      line-height:1;
+      text-transform:uppercase;
+      margin:0 0 14px;
+      letter-spacing:0.5px;
+      color:var(--dark);
+    }
+    .section-title .red{color:var(--red);}
+    .section-title .gold{color:#f0f0f0;}
+    .section-dark .section-title{color:#fff;}
+    .section-lead{color:var(--muted); max-width:760px; margin:0; font-size:1.02rem;}
+    .section-head{margin-bottom:34px;}
+    .section-head.center{text-align:center; margin-left:auto; margin-right:auto;}
+    .section-head.center .section-lead{margin-inline:auto;}
+    .divider{
+      width:70px; height:4px; background:var(--red); border-radius:2px; margin:16px 0 0;
+    }
+    .section-head.center .divider{margin-inline:auto;}
+    .section-dark .section-lead{color:#d8ceca;}
+    /* ABOUT */
+    .about-grid{
+      display:grid;
+      grid-template-columns:minmax(0, 1fr) minmax(0, 1.1fr);
+      gap:44px;
+      align-items:center;
+    }
+    .about-photo{
+      border-radius:4px;
+      min-height:420px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.08), rgba(0,0,0,0.35)),
+        linear-gradient(135deg, #5a5a5a 0%, #333333 45%, #1a1a1a 100%);
+      position:relative;
+      overflow:hidden;
+      box-shadow:0 14px 34px rgba(0,0,0,0.18);
+      display:flex;
+      align-items:flex-end;
+      padding:28px;
+    }
+    .about-photo .photo-content{
+      position:relative;
+      color:#fff;
+      max-width:360px;
+    }
+    .about-photo .photo-badge{
+      display:inline-block;
+      background:var(--red);
+      color:#fff;
+      font-family:'Oswald', sans-serif;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      font-size:0.85rem;
+      padding:8px 14px;
+      border-radius:2px;
+      margin-bottom:14px;
+    }
+    .about-photo h3{
+      font-family:'Oswald', sans-serif;
+      font-size:2.6rem;
+      line-height:0.95;
+      margin:0 0 8px;
+      text-transform:uppercase;
+    }
+    .about-photo p{margin:0; color:#f0e3de; font-size:0.96rem;}
+    .about-photo .about-photo-img{
+      position:absolute; inset:0;
+      width:100%; height:100%;
+      object-fit:cover;
+      filter:none;
+    }
+    .about-photo .about-photo-overlay{
+      position:absolute; inset:0;
+      background:linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.25) 35%, rgba(0,0,0,0.72) 100%);
+    }
+    .about-photo .music-notes{
+      position:absolute; right:20px; top:18px;
+      font-size:120px; color:rgba(255,255,255,0.10); font-family:Georgia,serif; line-height:1; z-index:1;
+    }
+    .about-photo .photo-content{ position:relative; z-index:2; }
+    .about-content p{margin:0 0 16px; color:#4f4a48; font-size:1rem;}
+    .about-content p strong{color:#2b2625;}
+    .about-highlights{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:16px;
+      margin:28px 0 30px;
+    }
+    .highlight{
+      padding:18px 14px;
+      background:#fff;
+      border:1px solid var(--line);
+      border-top:3px solid var(--red);
+      text-align:center;
+      border-radius:3px;
+    }
+    .highlight strong{
+      display:block;
+      font-family:'Oswald', sans-serif;
+      font-size:1.5rem;
+      color:var(--red);
+      line-height:1.1;
+      text-transform:uppercase;
+      margin-bottom:6px;
+    }
+    .highlight span{font-size:0.8rem; color:#666; font-weight:600; line-height:1.4; display:block;}
+
+    /* PRESENTACIONES / TABLE */
+    .presentaciones-grid{
+      display:grid;
+      grid-template-columns:minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap:30px;
+      align-items:start;
+    }
+    .table-wrap{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:4px;
+      overflow:hidden;
+      box-shadow:0 6px 18px rgba(0,0,0,0.05);
+    }
+    .shows-table{
+      width:100%;
+      border-collapse:collapse;
+      font-size:0.95rem;
+    }
+    .shows-table th{
+      background:var(--red);
+      color:#fff;
+      font-family:'Oswald', sans-serif;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      font-size:1rem;
+      font-weight:500;
+      text-align:left;
+      padding:14px 18px;
+    }
+    .shows-table td{
+      padding:14px 18px;
+      border-bottom:1px solid #eee7e3;
+      color:#444;
+      vertical-align:top;
+    }
+    .shows-table tr:last-child td{border-bottom:0;}
+    .shows-table tr:nth-child(even) td{background:#fbf8f7;}
+    .shows-table .status{
+      display:inline-block;
+      font-size:0.72rem;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:0.5px;
+      padding:6px 10px;
+      border-radius:3px;
+      background:#efefef;
+      color:var(--red);
+      white-space:nowrap;
+    }
+    .presentaciones-side{
+      background:linear-gradient(180deg, #1f1f1f 0%, #2b2b2b 100%);
+      color:#fff;
+      border-radius:4px;
+      padding:30px 28px;
+      box-shadow:0 10px 28px rgba(0,0,0,0.12);
+      min-height:100%;
+    }
+    .presentaciones-side h3{
+      font-family:'Oswald', sans-serif;
+      font-size:2rem;
+      line-height:1;
+      margin:0 0 10px;
+      text-transform:uppercase;
+      color:#f0f0f0;
+    }
+    .presentaciones-side p{color:#e6dada; margin:0 0 18px; font-size:0.96rem;}
+    .check-list{list-style:none; margin:0 0 24px; padding:0; display:grid; gap:12px;}
+    .check-list li{display:flex; gap:10px; align-items:flex-start; color:#f3ecea; font-size:0.93rem;}
+    .check-list .check{color:#f0f0f0; font-weight:700; line-height:1.4;}
+
+    /* SERVICES */
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(4, minmax(0,1fr));
+      gap:22px;
+    }
+    .service-card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:4px;
+      padding:28px 22px;
+      text-align:center;
+      transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .service-card:hover{
+      transform:translateY(-4px);
+      box-shadow:0 12px 28px rgba(0,0,0,0.08);
+      border-color:#dccfcc;
+    }
+    .service-icon{
+      width:68px; height:68px;
+      margin:0 auto 18px;
+      border-radius:50%;
+      background:#f1f1f1;
+      color:var(--red);
+      display:grid; place-items:center;
+      font-size:1.8rem;
+    }
+    .service-card h3{
+      font-family:'Oswald', sans-serif;
+      font-size:1.45rem;
+      margin:0 0 10px;
+      text-transform:uppercase;
+      color:#2a2626;
+      letter-spacing:0.5px;
+    }
+    .service-card p{margin:0; color:#666; font-size:0.9rem; line-height:1.7;}
+
+    /* VIDEOS */
+    .videos-layout{
+      display:grid;
+      grid-template-columns:minmax(0, 1.4fr) minmax(0, 0.8fr);
+      gap:24px;
+      align-items:stretch;
+    }
+    .video-main{
+      background:#000;
+      border-radius:4px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.12);
+      min-height:420px;
+    }
+    .video-main iframe{
+      width:100%;
+      height:100%;
+      min-height:420px;
+      border:0;
+      display:block;
+    }
+    .video-playlist{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:4px;
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+    }
+    .playlist-head{
+      padding:16px 18px;
+      background:#faf7f6;
+      border-bottom:1px solid var(--line);
+      font-family:'Oswald', sans-serif;
+      text-transform:uppercase;
+      font-size:1.1rem;
+      letter-spacing:0.5px;
+      color:#2a2626;
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+    }
+    .playlist-head span{color:#888; font-size:0.75rem; font-family:'Open Sans', sans-serif; font-weight:700;}
+    .playlist-item{
+      display:flex;
+      gap:14px;
+      padding:14px 16px;
+      border-bottom:1px solid #eee8e5;
+      cursor:pointer;
+      align-items:flex-start;
+      transition:background .15s ease;
+      text-align:left;
+      background:#fff;
+      width:100%;
+      border-left:0; border-right:0; border-top:0;
+      font:inherit;
+    }
+    .playlist-item:last-child{border-bottom:0;}
+    .playlist-item:hover{background:#fbf6f5;}
+    .playlist-item.active{background:#efefef;}
+    .playlist-thumb{
+      width:96px; min-width:96px;
+      aspect-ratio:16/9;
+      background:#3a2525;
+      border-radius:3px;
+      overflow:hidden;
+      position:relative;
+    }
+    .playlist-thumb img{width:100%;height:100%;object-fit:cover;}
+    .playlist-thumb .mini-play{
+      position:absolute; inset:0; display:grid; place-items:center;
+      background:rgba(0,0,0,0.2);
+    }
+    .playlist-thumb .mini-play svg{width:22px;height:22px; fill:#fff; filter:drop-shadow(0 2px 4px rgba(0,0,0,0.5));}
+    .playlist-meta h4{
+      margin:0 0 6px;
+      font-size:0.86rem;
+      line-height:1.45;
+      color:#2f2a2a;
+      font-weight:700;
+    }
+    .playlist-meta span{font-size:0.74rem; color:#888; font-weight:600;}
+    .playlist-item.active .playlist-meta h4{color:var(--red);}
+    .videos-note{
+      margin-top:16px;
+      color:#777;
+      font-size:0.84rem;
+    }
+
+    /* GALLERY */
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(4, minmax(0,1fr));
+      gap:16px;
+    }
+    .gallery-card{
+      position:relative;
+      min-height:280px;
+      border-radius:4px;
+      overflow:hidden;
+      display:flex;
+      align-items:flex-end;
+      padding:20px;
+      color:#fff;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1);
+      transition:transform .2s ease;
+    }
+    .gallery-card:hover{transform:translateY(-4px);}
+    .gallery-card .g-bg{
+      position:absolute; inset:0;
+    }
+    .gallery-card:nth-child(1) .g-bg{background:linear-gradient(160deg,#6a6a6a,#1f1f1f);}
+    .gallery-card:nth-child(2) .g-bg{background:linear-gradient(160deg,#5a5a5a,#1a1a1a);}
+    .gallery-card:nth-child(3) .g-bg{background:linear-gradient(160deg,#505050,#181818);}
+    .gallery-card:nth-child(4) .g-bg{background:linear-gradient(160deg,#666666,#1d1d1d);}
+    .gallery-card .g-bg img{
+      width:100%; height:100%;
+      object-fit:cover;
+      filter:none;
+      transition:transform .35s ease, filter .35s ease;
+      display:block;
+    }
+    .gallery-card:hover .g-bg img{ transform:scale(1.04); filter:brightness(1.03); }
+    .gallery-card .g-bg .g-icon{
+      position:absolute; inset:0; display:grid; place-items:center;
+      font-size:4.5rem; color:rgba(255,255,255,0.14); font-family:Georgia,serif;
+    }
+    .gallery-card .g-overlay{
+      position:absolute; inset:0;
+      background:linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.2) 40%, rgba(0,0,0,0.72) 100%);
+    }
+    .gallery-card .g-cap{position:relative; z-index:2;}
+    .gallery-card .g-cap span{
+      display:block; font-size:0.68rem; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:#e0e0e0; margin-bottom:6px;
+    }
+    .gallery-card .g-cap h3{
+      margin:0; font-family:'Oswald',sans-serif; font-size:1.7rem; line-height:1; text-transform:uppercase;
+    }
+    .gallery-cta{margin-top:28px; text-align:center;}
+    .gallery-cta p{color:#666; margin:0 0 14px; font-size:0.94rem;}
+    /* CONTACT */
+    .contact-grid{
+      display:grid;
+      grid-template-columns:minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap:30px;
+      align-items:stretch;
+    }
+    .contact-panel{
+      background:#1f1f1f;
+      color:#fff;
+      border-radius:4px;
+      padding:32px 28px;
+    }
+    .contact-panel h3{
+      font-family:'Oswald', sans-serif;
+      font-size:2rem;
+      margin:0 0 8px;
+      text-transform:uppercase;
+      color:#f0f0f0;
+      line-height:1;
+    }
+    .contact-panel > p{color:#ddd0cc; margin:0 0 24px; font-size:0.94rem;}
+    .contact-item{
+      display:flex; gap:14px; align-items:flex-start;
+      padding:14px 0;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+    .contact-item:last-of-type{border-bottom:0;}
+    .contact-item .c-icon{
+      width:42px; height:42px; border-radius:3px;
+      background:rgba(255,255,255,0.1);
+      color:#f0f0f0;
+      display:grid; place-items:center;
+      flex-shrink:0;
+    }
+    .contact-item .c-icon svg{width:20px;height:20px;}
+    .contact-item .c-label{
+      font-size:0.7rem; font-weight:800; letter-spacing:1.2px; text-transform:uppercase; color:#cdbfb8; margin-bottom:4px;
+    }
+    .contact-item .c-value{font-size:0.98rem; color:#fff; font-weight:600;}
+    .contact-item .c-value a{color:#fff; text-decoration:underline; text-decoration-color:rgba(255,255,255,0.3);}
+    .contact-item .c-value a:hover{color:#f0f0f0;}
+    .contact-socials{display:flex; gap:10px; margin-top:22px;}
+    .contact-socials a{
+      width:42px;height:42px;border-radius:3px;
+      background:rgba(255,255,255,0.08); color:#fff;
+      display:grid; place-items:center;
+      transition:all .2s ease;
+    }
+    .contact-socials a:hover{background:var(--red);}
+    .contact-socials svg{width:20px;height:20px;}
+
+    .form-panel{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:4px;
+      padding:32px 28px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.05);
+    }
+    .form-panel h3{
+      font-family:'Oswald', sans-serif;
+      font-size:2rem;
+      margin:0 0 6px;
+      text-transform:uppercase;
+      color:#2a2626;
+      line-height:1;
+    }
+    .form-panel > p{color:#666; margin:0 0 22px; font-size:0.92rem;}
+    .form-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+    .field{display:flex; flex-direction:column; gap:7px;}
+    .field.full{grid-column:span 2;}
+    .field label{font-size:0.8rem; font-weight:700; color:#333;}
+    .field input,.field select,.field textarea{
+      width:100%; padding:13px 14px;
+      font:inherit; font-size:0.92rem;
+      color:#333; background:#fcfaf9;
+      border:1px solid #d8cfca; border-radius:3px;
+      outline:none; transition:border-color .2s ease, box-shadow .2s ease;
+      min-width:0;
+    }
+    .field input:focus,.field select:focus,.field textarea:focus{
+      border-color:var(--red);
+      box-shadow:0 0 0 4px rgba(0,0,0,0.08);
+    }
+    .field textarea{min-height:120px; resize:vertical;}
+    .form-actions{margin-top:18px;}
+    .form-actions .btn{width:100%; justify-content:center;}
+    .form-note{margin:12px 0 0; font-size:0.76rem; color:#777; line-height:1.6;}
+    .form-feedback{display:none; margin-top:14px; padding:12px 14px; border-radius:3px; font-size:0.86rem;}
+    .form-feedback.show{display:block;}
+    .form-feedback.error{background:#f6f6f6; color:#222; border:1px solid #cfcfcf;}
+    .form-feedback.success{background:#f1f1f1; color:#111; border:1px solid #cfcfcf;}
+
+    /* FOOTER */
+    .site-footer{
+      background:#1a1414;
+      color:#d8cfca;
+      padding:46px 0 0;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) minmax(0,0.7fr) minmax(0,0.7fr);
+      gap:36px;
+      padding-bottom:30px;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+    .footer-brand .brand-name{color:#fff;}
+    .footer-brand .brand-name span{color:#c9b8a8;}
+    .footer-brand p{margin:16px 0 0; color:#c9beb9; font-size:0.92rem; max-width:340px; line-height:1.75;}
+    .footer-col h4{
+      font-family:'Oswald', sans-serif;
+      font-size:1.2rem;
+      text-transform:uppercase;
+      color:#fff;
+      margin:0 0 16px;
+      letter-spacing:0.5px;
+    }
+    .footer-links{list-style:none; margin:0; padding:0; display:grid; gap:10px;}
+    .footer-links a{color:#d8cfca; font-size:0.9rem; transition:color .2s;}
+    .footer-links a:hover{color:#f0f0f0;}
+    .footer-contact{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+    .footer-contact li{font-size:0.9rem; color:#d8cfca; line-height:1.6;}
+    .footer-contact strong{color:#fff;}
+    .footer-socials{display:flex; gap:10px; margin-top:18px;}
+    .footer-socials a{
+      width:40px;height:40px;border-radius:3px;background:rgba(255,255,255,0.08);
+      display:grid;place-items:center;color:#fff; transition:all .2s;
+    }
+    .footer-socials a:hover{background:var(--red);}
+    .footer-socials svg{width:18px;height:18px;}
+    .footer-bottom{
+      padding:18px 0 26px;
+      display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+      font-size:0.8rem; color:#a89d98;
+    }
+
+    /* WhatsApp float */
+    .wa-float{
+      position:fixed; right:20px; bottom:20px;
+      width:58px; height:58px; border-radius:50%;
+      background:#111111; color:#fff;
+      display:grid; place-items:center;
+      box-shadow:0 8px 24px rgba(0,0,0,0.35);
+      z-index:90; transition:transform .2s ease;
+    }
+    .wa-float:hover{transform:translateY(-3px) scale(1.04);}
+    .wa-float svg{width:30px;height:30px;}
+
+    /* RESPONSIVE */
+    @media (max-width: 1020px){
+      .hero-inner{grid-template-columns:1fr; min-height:auto;}
+      .hero{min-height:auto;}
+      .hero-media{justify-content:flex-start;}
+      .about-grid,.presentaciones-grid,.videos-layout,.contact-grid{grid-template-columns:1fr;}
+      .services-grid,.gallery-grid{grid-template-columns:repeat(2, minmax(0,1fr));}
+      .footer-grid{grid-template-columns:1fr 1fr;}
+    }
+    @media (max-width: 760px){
+      .menu-toggle{display:inline-grid; place-items:center;}
+      .nav-links{
+        position:absolute; top:calc(100% + 8px); left:12px; right:12px;
+        background:#fff; border:1px solid #e8e1dd; border-radius:4px;
+        padding:14px 18px; flex-direction:column; align-items:stretch; gap:0;
+        box-shadow:0 12px 28px rgba(0,0,0,0.1);
+        display:none;
+      }
+      .nav-links.open{display:flex;}
+      .nav-links a{display:block; padding:12px 0; border-bottom:1px solid #f0eae7;}
+      .nav-links li:last-child a{border-bottom:0;}
+      .about-highlights{grid-template-columns:1fr;}
+      .form-grid{grid-template-columns:1fr;}
+      .field.full{grid-column:span 1;}
+      .footer-grid{grid-template-columns:1fr; gap:28px;}
+      .video-main,.video-main iframe{min-height:280px;}
+    }
+    @media (max-width: 540px){
+      .container{width:min(100% - 40px, var(--max));}
+      .hero-inner{width:min(100% - 40px, var(--max)); padding:48px 0;}
+      .services-grid,.gallery-grid{grid-template-columns:1fr;}
+      .hero-actions{flex-direction:column; align-items:stretch;}
+      .btn{justify-content:center;}
+      .brand-name{font-size:1.6rem;}
+      .playlist-thumb{width:82px; min-width:82px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Grupo La B y La S - Inicio">
+        <div class="brand-logo" aria-hidden="true">
+          <div class="brand-logo-inner">B&S</div>
+        </div>
+        <div class="brand-name">
+          Grupo La B y La S
+          <span>Agrupación Musical</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#presentaciones">Presentaciones</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="deco deco-1">♪</span>
+      <span class="deco deco-2">♫</span>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">Llay Llay · Región de Valparaíso · Chile</p>
+        <h1>Música y alegría<br><span class="gold">para tu evento</span></h1>
+        <p>Somos <strong>Grupo La B y La S</strong>, agrupación musical en vivo para fiestas privadas, celebraciones y eventos comunitarios. Llevamos el ritmo y la energía que tu fiesta merece.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="hero-whatsapp" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+            Contratar por WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#presentaciones">Ver presentaciones</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-feature">
+          <div class="frame frame-photo">
+            <img class="frame-img" src="images/foto6.jpg" alt="Grupo La B y La S en presentación" loading="eager">
+            <div class="frame-overlay" aria-hidden="true"></div>
+            <div class="frame-content">
+              <span class="notes n1" aria-hidden="true">♪</span>
+              <span class="notes n2" aria-hidden="true">♫</span>
+              <div class="play-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <h3>Grupo La B y La S</h3>
+              <p>Show musical en vivo · Fiestas y eventos</p>
+            </div>
+          </div>
+          <div class="hero-feature-caption">
+            <span><span class="dot" aria-hidden="true"></span>En vivo</span>
+            <span>Fiestas privadas · Eventos · Celebraciones</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="section section-white" id="nosotros">
+    <div class="container about-grid">
+      <div class="about-photo" aria-label="Foto de Grupo La B y La S">
+        <img class="about-photo-img" src="images/foto2.jpg" alt="Grupo La B y La S en presentación en vivo" loading="lazy">
+        <div class="about-photo-overlay" aria-hidden="true"></div>
+        <span class="music-notes" aria-hidden="true">♪</span>
+        <div class="photo-content">
+          <span class="photo-badge">Agrupación musical</span>
+          <h3>La B y La S</h3>
+          <p>Música en vivo que se siente, se baila y se recuerda.</p>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="section-head">
+          <h2 class="section-title">Sobre <span class="red">nosotros</span></h2>
+          <div class="divider"></div>
+        </div>
+        <p><strong>Grupo La B y La S</strong> es una agrupación musical de <strong>Llay Llay, Región de Valparaíso</strong>, dedicada a entregar música y alegría en cada presentación.</p>
+        <p>Nos especializamos en <strong>shows en vivo</strong> para fiestas privadas y eventos de todo tipo, con la energía y el ambiente que tu celebración necesita para convertirse en un momento inolvidable.</p>
+        <p>Si estás organizando un cumpleaños, matrimonio, fiesta familiar o evento comunitario, llevamos la música para que todos disfruten.</p>
+
+        <div class="about-highlights">
+          <div class="highlight">
+            <strong>100%</strong>
+            <span>Show en vivo</span>
+          </div>
+          <div class="highlight">
+            <strong>V Región</strong>
+            <span>Desde Llay Llay para tu evento</span>
+          </div>
+          <div class="highlight">
+            <strong>+ Eventos</strong>
+            <span>Privados y comunitarios</span>
+          </div>
+        </div>
+
+        <a class="btn btn-primary" href="#contacto">Cotizar evento</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESENTACIONES / SERVICIOS -->
+  <section class="section section-gray" id="presentaciones">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Presentaciones <span class="red">y servicios</span></h2>
+        <p class="section-lead">Llevamos nuestro show musical a distintos tipos de eventos. Revisa nuestras presentaciones y contáctanos para agendar la tuya.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="presentaciones-grid">
+        <div class="table-wrap">
+          <table class="shows-table">
+            <thead>
+              <tr>
+                <th>Tipo de evento</th>
+                <th>Disponibilidad</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Fiestas privadas</strong><br><small style="color:#777;">Cumpleaños, aniversarios, reuniones familiares</small></td>
+                <td><span class="status">Agenda abierta</span></td>
+              </tr>
+              <tr>
+                <td><strong>Matrimonios y celebraciones</strong><br><small style="color:#777;">Momentos especiales con música en vivo</small></td>
+                <td><span class="status">Agenda abierta</span></td>
+              </tr>
+              <tr>
+                <td><strong>Eventos comunitarios</strong><br><small style="color:#777;">Actividades municipales y sociales</small></td>
+                <td><span class="status">Agenda abierta</span></td>
+              </tr>
+              <tr>
+                <td><strong>Fiestas patrias y tradiciones</strong><br><small style="color:#777;">Celebraciones con identidad y alegría</small></td>
+                <td><span class="status">Consultar fecha</span></td>
+              </tr>
+              <tr>
+                <td><strong>Shows en vivo</strong><br><small style="color:#777;">Presentaciones musicales para tu público</small></td>
+                <td><span class="status">Consultar fecha</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="presentaciones-side">
+          <h3>Contrata a<br>La B y La S</h3>
+          <p>Hacemos de tu evento una celebración con música en vivo, buena energía y cercanía con el público.</p>
+          <ul class="check-list">
+            <li><span class="check">✔</span><span>Show musical en vivo para todo tipo de público.</span></li>
+            <li><span class="check">✔</span><span>Ideal para fiestas privadas y eventos familiares.</span></li>
+            <li><span class="check">✔</span><span>Agrupación de Llay Llay, V Región.</span></li>
+            <li><span class="check">✔</span><span>Cotización rápida por WhatsApp.</span></li>
+          </ul>
+          <a class="btn btn-gold" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20consultar%20disponibilidad%20para%20un%20evento." target="_blank" rel="noopener">Consultar disponibilidad</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS (tarjetas) -->
+  <section class="section section-white" id="servicios">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title">Llevamos la música <span class="red">a tu celebración</span></h2>
+        <p class="section-lead">Nos adaptamos a tu evento para crear un ambiente alegre y memorable.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🎉</div>
+          <h3>Fiestas privadas</h3>
+          <p>Cumpleaños, aniversarios y reuniones familiares con música en vivo para que todos disfruten.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🎤</div>
+          <h3>Shows en vivo</h3>
+          <p>Presentaciones musicales con energía y repertorio para animar a tu público.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">💍</div>
+          <h3>Matrimonios</h3>
+          <p>Acompañamos tu celebración con un show que crea momentos inolvidables.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🎪</div>
+          <h3>Eventos comunitarios</h3>
+          <p>Actividades sociales, municipales y fiestas tradicionales con alegría y cercanía.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- VIDEOS -->
+  <section class="section section-gray" id="videos">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Nuestros <span class="red">videos</span></h2>
+        <p class="section-lead">Escucha y mira parte de nuestro trabajo. Puedes reemplazar estos videos por los de tu canal de YouTube cuando quieras.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="videos-layout">
+        <div class="video-main">
+          <iframe id="main-video" src="https://www.youtube.com/embed/8yL5v2nQ4YI" title="Video de Grupo La B y La S" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+
+        <div class="video-playlist" aria-label="Lista de videos">
+          <div class="playlist-head">
+            <div>Grupo La B y La S</div>
+            <span>Videos</span>
+          </div>
+
+          <button class="playlist-item active" type="button" data-video="8yL5v2nQ4YI" data-title="Presentación en vivo - Grupo La B y La S">
+            <div class="playlist-thumb">
+              <img src="https://img.youtube.com/vi/8yL5v2nQ4YI/hqdefault.jpg" alt="Miniatura video 1" loading="lazy">
+              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            </div>
+            <div class="playlist-meta">
+              <h4>Presentación en vivo - Grupo La B y La S</h4>
+              <span>Ver video</span>
+            </div>
+          </button>
+
+          <button class="playlist-item" type="button" data-video="fJ9rUzIMcZQ" data-title="Música y alegría en evento - Grupo La B y La S">
+            <div class="playlist-thumb">
+              <img src="https://img.youtube.com/vi/fJ9rUzIMcZQ/hqdefault.jpg" alt="Miniatura video 2" loading="lazy">
+              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            </div>
+            <div class="playlist-meta">
+              <h4>Música y alegría en evento - Grupo La B y La S</h4>
+              <span>Ver video</span>
+            </div>
+          </button>
+
+          <button class="playlist-item" type="button" data-video="kXYiU_JCYtU" data-title="Show en vivo - Grupo La B y La S">
+            <div class="playlist-thumb">
+              <img src="https://img.youtube.com/vi/kXYiU_JCYtU/hqdefault.jpg" alt="Miniatura video 3" loading="lazy">
+              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            </div>
+            <div class="playlist-meta">
+              <h4>Show en vivo - Grupo La B y La S</h4>
+              <span>Ver video</span>
+            </div>
+          </button>
+
+          <button class="playlist-item" type="button" data-video="3JZ_D3ELwOQ" data-title="Celebración con Grupo La B y La S">
+            <div class="playlist-thumb">
+              <img src="https://img.youtube.com/vi/3JZ_D3ELwOQ/hqdefault.jpg" alt="Miniatura video 4" loading="lazy">
+              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            </div>
+            <div class="playlist-meta">
+              <h4>Celebración con Grupo La B y La S</h4>
+              <span>Ver video</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <p class="videos-note">* Puedo cambiar estos videos por enlaces reales de YouTube/Facebook/Instagram del grupo cuando me los envíes.</p>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section section-white" id="galeria">
+    <div class="container">
+      <div class="section-head center">
+        <h2 class="section-title">Galería <span class="red">de momentos</span></h2>
+        <p class="section-lead">Un vistazo a la energía y alegría que llevamos a cada presentación.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="gallery-grid">
+        <a class="gallery-card" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Ver shows en Instagram">
+          <div class="g-bg"><img src="images/foto1.jpg" alt="Grupo La B y La S en show en vivo" loading="lazy"></div>
+          <div class="g-overlay" aria-hidden="true"></div>
+          <div class="g-cap"><span>En vivo</span><h3>Shows</h3></div>
+        </a>
+        <a class="gallery-card" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Ver fiestas privadas en Instagram">
+          <div class="g-bg"><img src="images/foto3.jpg" alt="Presentación musical en evento privado" loading="lazy"></div>
+          <div class="g-overlay" aria-hidden="true"></div>
+          <div class="g-cap"><span>Eventos</span><h3>Fiestas privadas</h3></div>
+        </a>
+        <a class="gallery-card" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Ver comunidad en Instagram">
+          <div class="g-bg"><img src="images/foto4.jpg" alt="Grupo La B y La S en evento comunitario" loading="lazy"></div>
+          <div class="g-overlay" aria-hidden="true"></div>
+          <div class="g-cap"><span>Comunidad</span><h3>Encuentros</h3></div>
+        </a>
+        <a class="gallery-card" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Ver celebraciones en Instagram">
+          <div class="g-bg"><img src="images/foto5.jpg" alt="Celebración con música en vivo" loading="lazy"></div>
+          <div class="g-overlay" aria-hidden="true"></div>
+          <div class="g-cap"><span>Tradición</span><h3>Celebraciones</h3></div>
+        </a>
+      </div>
+
+      <div class="gallery-cta">
+        <p>Encuentra más fotos y videos en nuestras redes.</p>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <a class="btn btn-outline" style="border-color:#cfc4bf; color:#333;" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-outline" style="border-color:#cfc4bf; color:#333;" href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- CONTACTO -->
+  <section class="section section-gray" id="contacto">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Contacto <span class="red">y contrataciones</span></h2>
+        <p class="section-lead">Cotiza tu evento con nosotros. Escríbenos por WhatsApp y te respondemos a la brevedad.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>Hablemos</h3>
+          <p>Cuéntanos la fecha, el lugar y el tipo de evento. Te ayudamos a coordinar el show musical ideal para tu celebración.</p>
+
+          <div class="contact-item">
+            <div class="c-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+            </div>
+            <div>
+              <div class="c-label">WhatsApp / Teléfono</div>
+              <div class="c-value"><a id="contact-whatsapp" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener">+56 9 2682 3750</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="c-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+            </div>
+            <div>
+              <div class="c-label">Instagram</div>
+              <div class="c-value"><a href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener">@grupo_la_b_y_la_s</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="c-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.59-1.16-2.59-2.5 0-1.34 1.16-2.5 2.59-2.5.27 0 .54.04.79.12V9.86a5.85 5.85 0 0 0-.79-.05c-3.1 0-5.61 2.51-5.61 5.61S6.76 21.03 9.86 21.03c3.1 0 5.61-2.51 5.61-5.61V9.42a7.16 7.16 0 0 0 4.18 1.34V7.67c-.85 0-1.65-.26-2.31-.72-.26-.18-.5-.39-.74-.63z"/></svg>
+            </div>
+            <div>
+              <div class="c-label">TikTok</div>
+              <div class="c-value"><a href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener">@grupolabylas</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="c-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            </div>
+            <div>
+              <div class="c-label">Ubicación</div>
+              <div class="c-value">Llay Llay, Región de Valparaíso, Chile</div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.59-1.16-2.59-2.5 0-1.34 1.16-2.5 2.59-2.5.27 0 .54.04.79.12V9.86a5.85 5.85 0 0 0-.79-.05c-3.1 0-5.61 2.51-5.61 5.61S6.76 21.03 9.86 21.03c3.1 0 5.61-2.51 5.61-5.61V9.42a7.16 7.16 0 0 0 4.18 1.34V7.67c-.85 0-1.65-.26-2.31-.72-.26-.18-.5-.39-.74-.63z"/></svg>
+            </a>
+            <a id="social-whatsapp" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <h3>Solicita tu cotización</h3>
+          <p>Completa los datos y se abrirá WhatsApp con el mensaje listo para enviarnos.</p>
+
+          <form id="cotizacion-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="telefono">Teléfono (opcional)</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+56 9 ..." autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="tipo">Tipo de evento *</label>
+                <select id="tipo" name="tipo" required>
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option value="Fiesta privada">Fiesta privada</option>
+                  <option value="Cumpleaños">Cumpleaños</option>
+                  <option value="Matrimonio">Matrimonio</option>
+                  <option value="Evento comunitario / municipal">Evento comunitario / municipal</option>
+                  <option value="Fiestas patrias / celebración">Fiestas patrias / celebración</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fecha">Fecha del evento (opcional)</label>
+                <input type="date" id="fecha" name="fecha">
+              </div>
+              <div class="field full">
+                <label for="lugar">Lugar / comuna (opcional)</label>
+                <input type="text" id="lugar" name="lugar" placeholder="Ej: Llay Llay, San Felipe, Quillota...">
+              </div>
+              <div class="field full">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu evento: horario, cantidad de personas, qué necesitas..." required></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar por WhatsApp</button>
+            </div>
+            <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje. No almacenamos tus datos.</p>
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">
+            Grupo La B y La S
+            <span>Agrupación Musical</span>
+          </div>
+          <p>Música y alegría para fiestas privadas, celebraciones y eventos en vivo. Desde Llay Llay, Región de Valparaíso.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.59-1.16-2.59-2.5 0-1.34 1.16-2.5 2.59-2.5.27 0 .54.04.79.12V9.86a5.85 5.85 0 0 0-.79-.05c-3.1 0-5.61 2.51-5.61 5.61S6.76 21.03 9.86 21.03c3.1 0 5.61-2.51 5.61-5.61V9.42a7.16 7.16 0 0 0 4.18 1.34V7.67c-.85 0-1.65-.26-2.31-.72-.26-.18-.5-.39-.74-.63z"/></svg>
+            </a>
+            <a id="footer-whatsapp" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Secciones</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#presentaciones">Presentaciones</a></li>
+            <li><a href="#videos">Videos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li><strong>WhatsApp:</strong><br><a id="footer-whatsapp-text" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" style="color:#f0f0f0;">+56 9 2682 3750</a></li>
+            <li><strong>Instagram:</strong><br><a href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" style="color:#f0f0f0;">@grupo_la_b_y_la_s</a></li>
+            <li><strong>TikTok:</strong><br><a href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener" style="color:#f0f0f0;">@grupolabylas</a></li>
+            <li><strong>Ubicación:</strong><br>Llay Llay, V Región, Chile</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Grupo La B y La S. Todos los derechos reservados.</span>
+        <span>Sitio web oficial</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a class="wa-float" id="wa-float" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <script>
+    // CONFIGURACIÓN
+    const WHATSAPP_NUMBER = '56926823750';
+    const WHATSAPP_DISPLAY = '+56 9 2682 3750';
+    const DEFAULT_MESSAGE = 'Hola Grupo La B y La S, quiero cotizar un evento.';
+
+    function applyWhatsAppConfig() {
+      const waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(DEFAULT_MESSAGE);
+      ['hero-whatsapp','contact-whatsapp','social-whatsapp','wa-float','footer-whatsapp','footer-whatsapp-text'].forEach(function(id){
+        var el = document.getElementById(id);
+        if (el) el.href = waUrl;
+      });
+      var t = document.getElementById('footer-whatsapp-text');
+      if (t) t.textContent = WHATSAPP_DISPLAY;
+      var c = document.getElementById('contact-whatsapp');
+      if (c) c.textContent = WHATSAPP_DISPLAY;
+    }
+    applyWhatsAppConfig();
+
+    // Año
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menú móvil
+    var toggle = document.getElementById('menu-toggle');
+    var navLinks = document.getElementById('nav-links');
+    toggle.addEventListener('click', function() {
+      var isOpen = navLinks.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      toggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+    });
+    navLinks.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Abrir menú');
+      });
+    });
+
+    // Playlist de videos (cambia el iframe)
+    var mainVideo = document.getElementById('main-video');
+    var items = document.querySelectorAll('.playlist-item[data-video]');
+    items.forEach(function(item) {
+      item.addEventListener('click', function() {
+        items.forEach(function(i){ i.classList.remove('active'); });
+        item.classList.add('active');
+        var id = item.getAttribute('data-video');
+        var title = item.getAttribute('data-title') || 'Video';
+        mainVideo.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0';
+        mainVideo.title = title;
+      });
+    });
+
+    // Formulario -> WhatsApp
+    var form = document.getElementById('cotizacion-form');
+    var feedback = document.getElementById('form-feedback');
+    function showFeedback(msg, type) {
+      feedback.textContent = msg;
+      feedback.className = 'form-feedback show ' + type;
+    }
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      feedback.className = 'form-feedback';
+      feedback.textContent = '';
+
+      var nombre = document.getElementById('nombre').value.trim();
+      var telefono = document.getElementById('telefono').value.trim();
+      var tipo = document.getElementById('tipo').value;
+      var fecha = document.getElementById('fecha').value;
+      var lugar = document.getElementById('lugar').value.trim();
+      var mensaje = document.getElementById('mensaje').value.trim();
+
+      if (!nombre) { showFeedback('Por favor escribe tu nombre.', 'error'); document.getElementById('nombre').focus(); return; }
+      if (!tipo) { showFeedback('Por favor selecciona el tipo de evento.', 'error'); document.getElementById('tipo').focus(); return; }
+      if (!mensaje) { showFeedback('Por favor cuéntanos un poco sobre tu evento.', 'error'); document.getElementById('mensaje').focus(); return; }
+
+      var text = 'Hola Grupo La B y La S! Quiero cotizar un evento.\n\n';
+      text += '*Nombre:* ' + nombre + '\n';
+      if (telefono) text += '*Teléfono:* ' + telefono + '\n';
+      text += '*Tipo de evento:* ' + tipo + '\n';
+      if (fecha) {
+        var parts = fecha.split('-');
+        text += '*Fecha:* ' + parts[2] + '/' + parts[1] + '/' + parts[0] + '\n';
+      }
+      if (lugar) text += '*Lugar:* ' + lugar + '\n';
+      text += '\n*Mensaje:*\n' + mensaje;
+
+      var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+      showFeedback('¡Listo! Abriendo WhatsApp con tu mensaje...', 'success');
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
