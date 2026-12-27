@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Grupo La B y La S - Agrupación musical de Llay Llay, V Región. Música y alegría para fiestas privadas, eventos y shows en vivo. Contrataciones por WhatsApp.">
+  <meta name="description" content="Grupo La B y La S (BYS Banda Show) - Agrupación musical de Llay-Llay, Región de Valparaíso. Show en vivo para fiestas privadas, eventos y celebraciones. Contrataciones: +56 9 2682 3750.">
+  <link rel="icon" type="image/png" href="images/logo-bys.png">
   <title>Grupo La B y La S | Sitio Oficial</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -636,6 +637,7 @@
     .gallery-card .g-cap h3{
       margin:0; font-family:'Oswald',sans-serif; font-size:1.7rem; line-height:1; text-transform:uppercase;
     }
+    .gallery-wide{grid-column: span 2; min-height:320px;}
     .gallery-cta{margin-top:28px; text-align:center;}
     .gallery-cta p{color:#666; margin:0 0 14px; font-size:0.94rem;}
     /* CONTACT */
@@ -786,13 +788,124 @@
     .wa-float:hover{transform:translateY(-3px) scale(1.04);}
     .wa-float svg{width:30px;height:30px;}
 
+    /* MEMBERS / REPERTORIO / RIDER */
+    .members-grid{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:20px;
+    }
+    .member-card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-top:3px solid #111;
+      border-radius:4px;
+      padding:24px 20px;
+    }
+    .member-icon{
+      width:52px;height:52px;border-radius:50%;
+      background:#f1f1f1; display:grid; place-items:center;
+      font-size:1.5rem; margin-bottom:14px;
+    }
+    .member-card h3{
+      font-family:'Oswald', sans-serif;
+      font-size:1.25rem; margin:0 0 8px; text-transform:uppercase; color:#222;
+    }
+    .member-card p{margin:0; color:#666; font-size:0.9rem; line-height:1.7;}
+
+    .repertorio-grid{
+      display:grid;
+      grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);
+      gap:36px; align-items:start;
+    }
+    .repertoire-tags{display:flex; flex-wrap:wrap; gap:10px;}
+    .repertoire-tag{
+      padding:10px 16px;
+      background:#f5f5f5;
+      border:1px solid #ddd;
+      border-radius:3px;
+      font-size:0.84rem;
+      font-weight:700;
+      color:#333;
+    }
+    .repertorio-card{
+      background:#1f1f1f;
+      color:#fff;
+      border-radius:4px;
+      padding:30px 28px;
+    }
+    .repertorio-card h3{
+      font-family:'Oswald', sans-serif;
+      font-size:1.9rem; margin:0 0 16px; text-transform:uppercase; color:#f0f0f0; line-height:1;
+    }
+    .dark-check li{color:#ececec;}
+    .dark-check .check{color:#fff;}
+
+    .videos-social{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:22px;
+    }
+    .video-social-card{
+      display:flex; gap:20px; align-items:flex-start;
+      background:#fff; border:1px solid var(--line); border-radius:4px;
+      padding:28px 24px;
+      transition:transform .2s ease, box-shadow .2s ease;
+    }
+    .video-social-card:hover{transform:translateY(-3px); box-shadow:0 10px 24px rgba(0,0,0,0.08);}
+    .video-social-icon{
+      width:62px;height:62px; min-width:62px; border-radius:4px;
+      display:grid; place-items:center; background:#111; color:#fff;
+    }
+    .video-social-icon svg{width:30px;height:30px;}
+    .video-social-card h3{
+      font-family:'Oswald', sans-serif; font-size:1.45rem; margin:0 0 8px; text-transform:uppercase; color:#222;
+    }
+    .video-social-card p{margin:0 0 12px; color:#666; font-size:0.92rem; line-height:1.7;}
+    .video-social-link{font-weight:700; color:#111; font-size:0.88rem;}
+
+    .rider-grid{
+      display:grid;
+      grid-template-columns:minmax(0,0.95fr) minmax(0,1.05fr);
+      gap:30px; align-items:start;
+    }
+    .rider-card{
+      background:#fff; border:1px solid var(--line); border-radius:4px; padding:24px;
+    }
+    .rider-card h3{
+      font-family:'Oswald', sans-serif; font-size:1.45rem; margin:0 0 14px; text-transform:uppercase; color:#222;
+    }
+    .rider-list{list-style:none; margin:0; padding:0; display:grid; gap:10px;}
+    .rider-list li{padding:10px 0; border-bottom:1px solid #eee; color:#4f4a48; font-size:0.92rem; line-height:1.7;}
+    .rider-list li:last-child{border-bottom:0;}
+    .rider-list strong{color:#222;}
+    .stage-plot{
+      background:#fff; border:1px solid var(--line); border-radius:4px; padding:14px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.05);
+    }
+    .stage-plot img{width:100%; height:auto; display:block; border-radius:2px;}
+    .stage-plot figcaption{margin-top:10px; font-size:0.8rem; color:#666; text-align:center;}
+
+    .logo-strip{
+      margin-top:28px;
+      display:flex; align-items:center; gap:24px; flex-wrap:wrap;
+      padding:20px 22px; background:#fff; border:1px solid var(--line); border-radius:4px;
+    }
+    .logo-strip img{width:180px; max-width:100%; height:auto; display:block; filter:grayscale(100%) contrast(1.1);}
+    .logo-strip p{margin:0; color:#555; font-size:0.92rem; line-height:1.7; max-width:720px;}
+
+    .brand-logo-img{padding:0; overflow:hidden; background:#111;}
+    .brand-logo-photo{width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(100%) contrast(1.1);}
+    .contact-person{margin-top:6px; font-size:0.9rem; color:#ddd; line-height:1.7;}
+    .contact-person strong{color:#fff;}
+
     /* RESPONSIVE */
     @media (max-width: 1020px){
       .hero-inner{grid-template-columns:1fr; min-height:auto;}
       .hero{min-height:auto;}
       .hero-media{justify-content:flex-start;}
       .about-grid,.presentaciones-grid,.videos-layout,.contact-grid{grid-template-columns:1fr;}
-      .services-grid,.gallery-grid{grid-template-columns:repeat(2, minmax(0,1fr));}
+      .services-grid,.gallery-grid,.members-grid,.videos-social{grid-template-columns:repeat(2, minmax(0,1fr));}
+      .repertorio-grid,.rider-grid{grid-template-columns:1fr;}
       .footer-grid{grid-template-columns:1fr 1fr;}
     }
     @media (max-width: 760px){
@@ -813,10 +926,13 @@
       .footer-grid{grid-template-columns:1fr; gap:28px;}
       .video-main,.video-main iframe{min-height:280px;}
     }
+    @media (max-width: 760px){
+      .gallery-wide{grid-column: span 1; min-height:260px;}
+    }
     @media (max-width: 540px){
       .container{width:min(100% - 40px, var(--max));}
       .hero-inner{width:min(100% - 40px, var(--max)); padding:48px 0;}
-      .services-grid,.gallery-grid{grid-template-columns:1fr;}
+      .services-grid,.gallery-grid,.members-grid,.videos-social{grid-template-columns:1fr;}
       .hero-actions{flex-direction:column; align-items:stretch;}
       .btn{justify-content:center;}
       .brand-name{font-size:1.6rem;}
@@ -830,12 +946,12 @@
   <header class="site-header" id="site-header">
     <div class="container nav">
       <a class="brand" href="#inicio" aria-label="Grupo La B y La S - Inicio">
-        <div class="brand-logo" aria-hidden="true">
-          <div class="brand-logo-inner">B&S</div>
+        <div class="brand-logo brand-logo-img" aria-hidden="true">
+          <img src="images/logo-bys.png" alt="" class="brand-logo-photo">
         </div>
         <div class="brand-name">
           Grupo La B y La S
-          <span>Agrupación Musical</span>
+          <span>Banda Show · Llay-Llay</span>
         </div>
       </a>
 
@@ -851,8 +967,9 @@
         <li><a href="#inicio" class="active">Inicio</a></li>
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="#presentaciones">Presentaciones</a></li>
-        <li><a href="#videos">Videos</a></li>
+        <li><a href="#repertorio">Repertorio</a></li>
         <li><a href="#galeria">Galería</a></li>
+        <li><a href="#rider">Rider</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </div>
@@ -865,9 +982,9 @@
     </div>
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="hero-kicker">Llay Llay · Región de Valparaíso · Chile</p>
+        <p class="hero-kicker">Llay-Llay · Región de Valparaíso · Chile</p>
         <h1>Música y alegría<br><span class="gold">para tu evento</span></h1>
-        <p>Somos <strong>Grupo La B y La S</strong>, agrupación musical en vivo para fiestas privadas, celebraciones y eventos comunitarios. Llevamos el ritmo y la energía que tu fiesta merece.</p>
+        <p>Somos <strong>Grupo La B y La S (BYS Banda Show)</strong>, agrupación musical en vivo para fiestas privadas, celebraciones y eventos comunitarios. Llevamos el ritmo, la energía y un show integral que tu fiesta merece.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" id="hero-whatsapp" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
@@ -920,22 +1037,22 @@
           <h2 class="section-title">Sobre <span class="red">nosotros</span></h2>
           <div class="divider"></div>
         </div>
-        <p><strong>Grupo La B y La S</strong> es una agrupación musical de <strong>Llay Llay, Región de Valparaíso</strong>, dedicada a entregar música y alegría en cada presentación.</p>
-        <p>Nos especializamos en <strong>shows en vivo</strong> para fiestas privadas y eventos de todo tipo, con la energía y el ambiente que tu celebración necesita para convertirse en un momento inolvidable.</p>
-        <p>Si estás organizando un cumpleaños, matrimonio, fiesta familiar o evento comunitario, llevamos la música para que todos disfruten.</p>
+        <p><strong>BYS Banda Show (Grupo La B y La S)</strong> es una agrupación musical fundada en <strong>2021 en la comuna de Llay-Llay</strong>, Región de Valparaíso.</p>
+        <p>Conformada por músicos locales con experiencia, el proyecto nace con el compromiso de ofrecer un <strong>espectáculo integral en vivo</strong>, combinando energía, interacción con el público y un repertorio diseñado para mantener un ambiente bailable y dinámico.</p>
+        <p>Además de su labor musical, la banda mantiene un fuerte <strong>compromiso social</strong>, participando activamente en iniciativas comunitarias en apoyo a la Región de Valparaíso. Con una sólida presencia escénica y un equipo técnico profesional, garantizamos una experiencia musical de alto nivel.</p>
 
         <div class="about-highlights">
+          <div class="highlight">
+            <strong>2021</strong>
+            <span>Fundada en Llay-Llay</span>
+          </div>
           <div class="highlight">
             <strong>100%</strong>
             <span>Show en vivo</span>
           </div>
           <div class="highlight">
             <strong>V Región</strong>
-            <span>Desde Llay Llay para tu evento</span>
-          </div>
-          <div class="highlight">
-            <strong>+ Eventos</strong>
-            <span>Privados y comunitarios</span>
+            <span>Compromiso local y social</span>
           </div>
         </div>
 
@@ -1035,73 +1152,115 @@
       </div>
     </div>
   </section>
+  <!-- FORMACION / INTEGRANTES -->
+  <section class="section section-gray" id="formacion">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Formación <span class="red">musical</span></h2>
+        <p class="section-lead">BYS Banda Show está conformada por músicos locales con experiencia, con un formato en vivo pensado para hacer bailar y disfrutar a todo el público.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="members-grid">
+        <div class="member-card">
+          <div class="member-icon" aria-hidden="true">🎤</div>
+          <h3>Voz principal</h3>
+          <p>Liderazgo vocal y conexión con el público en cada show.</p>
+        </div>
+        <div class="member-card">
+          <div class="member-icon" aria-hidden="true">🎙️</div>
+          <h3>Animación y coros</h3>
+          <p>Energía, interacción y acompañamiento vocal para mantener la fiesta arriba.</p>
+        </div>
+        <div class="member-card">
+          <div class="member-icon" aria-hidden="true">🎹</div>
+          <h3>Teclados</h3>
+          <p>Base armónica y sonidos que dan identidad al repertorio en vivo.</p>
+        </div>
+        <div class="member-card">
+          <div class="member-icon" aria-hidden="true">🎸</div>
+          <h3>Bajo</h3>
+          <p>Groove y potencia para la pista de baile.</p>
+        </div>
+        <div class="member-card">
+          <div class="member-icon" aria-hidden="true">🥁</div>
+          <h3>Batería y percusión</h3>
+          <p>Ritmo en vivo con batería electrónica, timbales y accesorios de percusión.</p>
+        </div>
+        <div class="member-card">
+          <div class="member-icon" aria-hidden="true">🎛️</div>
+          <h3>Secuencias y sonido</h3>
+          <p>Respaldo técnico y secuencias para un show completo y profesional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPERTORIO -->
+  <section class="section section-white" id="repertorio">
+    <div class="container repertorio-grid">
+      <div>
+        <div class="section-head">
+          <h2 class="section-title">Repertorio <span class="red">bailable</span></h2>
+          <p class="section-lead">Un show pensado para mantener el ambiente arriba, con música que invita a cantar y bailar durante toda la celebración.</p>
+          <div class="divider"></div>
+        </div>
+        <p style="color:#4f4a48; margin:0 0 18px;">Adaptamos la energía del show según el tipo de evento y el público, con un formato dinámico y cercano.</p>
+        <div class="repertoire-tags">
+          <span class="repertoire-tag">Cumbia</span>
+          <span class="repertoire-tag">Música tropical</span>
+          <span class="repertoire-tag">Latinos bailable</span>
+          <span class="repertoire-tag">Clásicos populares</span>
+          <span class="repertoire-tag">Fiestas y celebraciones</span>
+          <span class="repertoire-tag">Chilenidad</span>
+        </div>
+        <p style="margin:22px 0 0; font-size:0.9rem; color:#666;">¿Tienes un estilo o momento especial en mente? Cuéntanos al cotizar y lo coordinamos.</p>
+      </div>
+      <div class="repertorio-card">
+        <h3>Un show para cada momento</h3>
+        <ul class="check-list dark-check">
+          <li><span class="check">✔</span><span>Entrada y animación para encender la fiesta.</span></li>
+          <li><span class="check">✔</span><span>Bloques bailables para mantener la pista llena.</span></li>
+          <li><span class="check">✔</span><span>Música para celebraciones familiares y comunitarias.</span></li>
+          <li><span class="check">✔</span><span>Interacción con el público durante la presentación.</span></li>
+        </ul>
+        <a class="btn btn-primary" href="#contacto">Pedir cotización</a>
+      </div>
+    </div>
+  </section>
+
   <!-- VIDEOS -->
   <section class="section section-gray" id="videos">
     <div class="container">
       <div class="section-head">
         <h2 class="section-title">Nuestros <span class="red">videos</span></h2>
-        <p class="section-lead">Escucha y mira parte de nuestro trabajo. Puedes reemplazar estos videos por los de tu canal de YouTube cuando quieras.</p>
+        <p class="section-lead">Pronto podrás ver aquí videos y presentaciones del grupo. También puedes encontrarnos en Instagram y TikTok.</p>
         <div class="divider"></div>
       </div>
 
-      <div class="videos-layout">
-        <div class="video-main">
-          <iframe id="main-video" src="https://www.youtube.com/embed/8yL5v2nQ4YI" title="Video de Grupo La B y La S" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-
-        <div class="video-playlist" aria-label="Lista de videos">
-          <div class="playlist-head">
-            <div>Grupo La B y La S</div>
-            <span>Videos</span>
+      <div class="videos-social">
+        <a class="video-social-card" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener">
+          <div class="video-social-icon ig" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
           </div>
-
-          <button class="playlist-item active" type="button" data-video="8yL5v2nQ4YI" data-title="Presentación en vivo - Grupo La B y La S">
-            <div class="playlist-thumb">
-              <img src="https://img.youtube.com/vi/8yL5v2nQ4YI/hqdefault.jpg" alt="Miniatura video 1" loading="lazy">
-              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-            </div>
-            <div class="playlist-meta">
-              <h4>Presentación en vivo - Grupo La B y La S</h4>
-              <span>Ver video</span>
-            </div>
-          </button>
-
-          <button class="playlist-item" type="button" data-video="fJ9rUzIMcZQ" data-title="Música y alegría en evento - Grupo La B y La S">
-            <div class="playlist-thumb">
-              <img src="https://img.youtube.com/vi/fJ9rUzIMcZQ/hqdefault.jpg" alt="Miniatura video 2" loading="lazy">
-              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-            </div>
-            <div class="playlist-meta">
-              <h4>Música y alegría en evento - Grupo La B y La S</h4>
-              <span>Ver video</span>
-            </div>
-          </button>
-
-          <button class="playlist-item" type="button" data-video="kXYiU_JCYtU" data-title="Show en vivo - Grupo La B y La S">
-            <div class="playlist-thumb">
-              <img src="https://img.youtube.com/vi/kXYiU_JCYtU/hqdefault.jpg" alt="Miniatura video 3" loading="lazy">
-              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-            </div>
-            <div class="playlist-meta">
-              <h4>Show en vivo - Grupo La B y La S</h4>
-              <span>Ver video</span>
-            </div>
-          </button>
-
-          <button class="playlist-item" type="button" data-video="3JZ_D3ELwOQ" data-title="Celebración con Grupo La B y La S">
-            <div class="playlist-thumb">
-              <img src="https://img.youtube.com/vi/3JZ_D3ELwOQ/hqdefault.jpg" alt="Miniatura video 4" loading="lazy">
-              <div class="mini-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-            </div>
-            <div class="playlist-meta">
-              <h4>Celebración con Grupo La B y La S</h4>
-              <span>Ver video</span>
-            </div>
-          </button>
-        </div>
+          <div>
+            <h3>Videos en Instagram</h3>
+            <p>Mira reels y presentaciones en vivo de @grupo_la_b_y_la_s.</p>
+            <span class="video-social-link">Ver Instagram →</span>
+          </div>
+        </a>
+        <a class="video-social-card" href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener">
+          <div class="video-social-icon tk" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.59-1.16-2.59-2.5 0-1.34 1.16-2.5 2.59-2.5.27 0 .54.04.79.12V9.86a5.85 5.85 0 0 0-.79-.05c-3.1 0-5.61 2.51-5.61 5.61S6.76 21.03 9.86 21.03c3.1 0 5.61-2.51 5.61-5.61V9.42a7.16 7.16 0 0 0 4.18 1.34V7.67c-.85 0-1.65-.26-2.31-.72-.26-.18-.5-.39-.74-.63z"/></svg>
+          </div>
+          <div>
+            <h3>Videos en TikTok</h3>
+            <p>Sigue nuestros shows, momentos y novedades en @grupolabylas.</p>
+            <span class="video-social-link">Ver TikTok →</span>
+          </div>
+        </a>
       </div>
-
-      <p class="videos-note">* Puedo cambiar estos videos por enlaces reales de YouTube/Facebook/Instagram del grupo cuando me los envíes.</p>
+      <p class="videos-note">* Si nos envías los videos (archivos MP4 o enlaces), los incorporamos en una galería dentro de la web.</p>
     </div>
   </section>
 
@@ -1135,6 +1294,11 @@
           <div class="g-overlay" aria-hidden="true"></div>
           <div class="g-cap"><span>Tradición</span><h3>Celebraciones</h3></div>
         </a>
+        <a class="gallery-card gallery-wide" href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" aria-label="Ver más fotos del grupo">
+          <div class="g-bg"><img src="images/galeria-dossier.jpg" alt="Galería fotográfica de BYS Banda Show" loading="lazy"></div>
+          <div class="g-overlay" aria-hidden="true"></div>
+          <div class="g-cap"><span>BYS Banda Show</span><h3>Galería fotográfica</h3></div>
+        </a>
       </div>
 
       <div class="gallery-cta">
@@ -1146,6 +1310,49 @@
       </div>
     </div>
   </section>
+  <!-- RIDER TECNICO -->
+  <section class="section section-white" id="rider">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Rider <span class="red">técnico</span></h2>
+        <p class="section-lead">Contamos con planificación técnica para escenarios y eventos. A continuación un resumen de nuestros requerimientos (dossier técnico completo disponible al contratar).</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="rider-grid">
+        <div>
+          <div class="rider-card" style="margin-bottom:20px;">
+            <h3>Escenario y sonido</h3>
+            <ul class="rider-list">
+              <li><strong>Consola FOH / Monitores:</strong> digital, mínimo 32 canales de entrada y 12 salidas auxiliares pre-fader configurables.</li>
+              <li><strong>Sistema de P.A.:</strong> profesional, ajustado y alineado (Line Array o fuente puntual según recinto), capaz de entregar 105 a 115 dB SPL continuo en FOH.</li>
+              <li><strong>Monitoreo:</strong> 6 envíos IEM mono independientes + sidefill L/R + drumfill.</li>
+              <li><strong>Backline / formato:</strong> batería electrónica, secuencias, bajo, teclados, percusión, voces principal y animación.</li>
+            </ul>
+          </div>
+          <div class="rider-card">
+            <h3>Inalámbricos y RF</h3>
+            <ul class="rider-list">
+              <li><strong>Voces inalámbricas:</strong> 2 canales profesionales (voz principal y animador). Sistemas aceptados: Shure Axient/ULX-D/QLX-D o Sennheiser EW-DX/6000/2000.</li>
+              <li><strong>Distribución de antenas:</strong> distribuidor activo y antenas direccionales con línea de vista al escenario.</li>
+              <li><strong>IEM:</strong> sistemas Shure PSM o Sennheiser EW IEM G4/2000, con combinador de antena obligatorio.</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="stage-plot">
+          <img src="images/stage-plot.jpg" alt="Plano de distribución y monitoreo de BYS Banda Show" loading="lazy">
+          <figcaption>Plano de distribución y monitoreo (referencial).</figcaption>
+        </figure>
+      </div>
+
+      <div class="logo-strip">
+        <img src="images/logo-bys.png" alt="Logo BYS Banda Show - La B y La S" loading="lazy">
+        <p><strong>BYS Banda Show</strong> — experiencia técnica y musical de alto nivel para eventos sociales, privados y comunitarios. Solicita el dossier técnico completo al momento de coordinar tu evento.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACTO -->
   <section class="section section-gray" id="contacto">
     <div class="container">
@@ -1165,8 +1372,9 @@
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
             </div>
             <div>
-              <div class="c-label">WhatsApp / Teléfono</div>
+              <div class="c-label">Contrataciones / WhatsApp</div>
               <div class="c-value"><a id="contact-whatsapp" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener">+56 9 2682 3750</a></div>
+              <div class="contact-person"><strong>Richard Acuña Lorca</strong><br><a href="https://wa.me/56983732216?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" style="color:#f0f0f0; text-decoration:underline;">+56 9 8373 2216</a></div>
             </div>
           </div>
 
@@ -1292,7 +1500,9 @@
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#nosotros">Nosotros</a></li>
             <li><a href="#presentaciones">Presentaciones</a></li>
-            <li><a href="#videos">Videos</a></li>
+            <li><a href="#repertorio">Repertorio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#rider">Rider técnico</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
         </div>
@@ -1300,10 +1510,11 @@
         <div class="footer-col">
           <h4>Contacto</h4>
           <ul class="footer-contact">
+            <li><strong>Contrataciones:</strong><br>Richard Acuña Lorca<br><a href="https://wa.me/56983732216?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" style="color:#f0f0f0;">+56 9 8373 2216</a></li>
             <li><strong>WhatsApp:</strong><br><a id="footer-whatsapp-text" href="https://wa.me/56926823750?text=Hola%20Grupo%20La%20B%20y%20La%20S%2C%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" style="color:#f0f0f0;">+56 9 2682 3750</a></li>
             <li><strong>Instagram:</strong><br><a href="https://www.instagram.com/grupo_la_b_y_la_s/" target="_blank" rel="noopener" style="color:#f0f0f0;">@grupo_la_b_y_la_s</a></li>
             <li><strong>TikTok:</strong><br><a href="https://www.tiktok.com/@grupolabylas" target="_blank" rel="noopener" style="color:#f0f0f0;">@grupolabylas</a></li>
-            <li><strong>Ubicación:</strong><br>Llay Llay, V Región, Chile</li>
+            <li><strong>Ubicación:</strong><br>Llay-Llay, Región de Valparaíso, Chile</li>
           </ul>
         </div>
       </div>
@@ -1358,19 +1569,7 @@
       });
     });
 
-    // Playlist de videos (cambia el iframe)
-    var mainVideo = document.getElementById('main-video');
-    var items = document.querySelectorAll('.playlist-item[data-video]');
-    items.forEach(function(item) {
-      item.addEventListener('click', function() {
-        items.forEach(function(i){ i.classList.remove('active'); });
-        item.classList.add('active');
-        var id = item.getAttribute('data-video');
-        var title = item.getAttribute('data-title') || 'Video';
-        mainVideo.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0';
-        mainVideo.title = title;
-      });
-    });
+    // (Sección de videos usa enlaces a redes sociales)
 
     // Formulario -> WhatsApp
     var form = document.getElementById('cotizacion-form');
